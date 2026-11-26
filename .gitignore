@@ -1,0 +1,20 @@
+
+# Compiled Java files
+bin/
+*.class
+
+# VS Code workspace settings
+.vscode/
+
+# Temporary files
+*.log
+*.tmp
+
+# Local secrets and configuration
+.env
+.env.*
+*.local.properties
+
+# Operating system files
+.DS_Store
+Thumbs.db
