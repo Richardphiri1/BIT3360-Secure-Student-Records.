@@ -51,15 +51,15 @@ SecureStudentRecords/
 
 The script creates the database tables, three demonstration student records, three demo application logins, four restricted database accounts, and their grants. It uses `INSERT IGNORE` for the sample records and demo logins so rerunning the script does not create duplicates.
 
-## 5. Demo application login accounts
+## 5.  application login accounts
 
 | Role | Username | Password |
 |---|---|---|
-| Administrator | `admin` | `Admin123!` |
-| Lecturer | `lecturer1` | `Lecturer123!` |
-| Student | `mary` | `Mary123!` |
+| Administrator | `Richard Phiri` | `Raygun5000` |
+| Lecturer | `Fortune Jere` | `Lecturer123!` |
+| Student | `Alintula Silwamba` | `Ali123!` |
 
-The student demo account is linked to the student number `ZUCO/BIT/001`.
+The student  account is linked to the student number `ZUCO/BIT/004`.
 
 ## 6. Run the Java application
 
