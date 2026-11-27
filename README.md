@@ -56,7 +56,7 @@ The script creates the database tables, three demonstration student records, thr
 | Role | Username | Password |
 |---|---|---|
 | Administrator | `Richard Phiri` | `Raygun5000` |
-| Lecturer | `Fortune Jere` | `44544jere.!` |
+| Lecturer | `Fortune Jere` | `44544jere.` |
 | Student | `Clever Choongo` | `Cle123!` |
 
 The student  account is linked to the student number `ZUCO/BIT/004`.
